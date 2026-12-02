@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="370" viewBox="0 0 1100 370">
+<rect width="1100" height="370" rx="20" fill="#0D1117" stroke="#30245E"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="45" y="48" fill="#B9A9EA" font-size="20" font-weight="700">FRONT-END</text>
+<g font-size="16" font-weight="600"><rect x="45" y="65" width="215" height="42" rx="8" fill="#F7DF1E"/><text x="152" y="92" text-anchor="middle" fill="#171717">JavaScript ES6</text><rect x="275" y="65" width="150" height="42" rx="8" fill="#E34F26"/><text x="350" y="92" text-anchor="middle" fill="#fff">HTML5</text><rect x="440" y="65" width="150" height="42" rx="8" fill="#1572B6"/><text x="515" y="92" text-anchor="middle" fill="#fff">CSS3</text></g>
+<text x="45" y="145" fill="#B9A9EA" font-size="20" font-weight="700">BACK-END</text>
+<g font-size="16" font-weight="600"><rect x="45" y="162" width="150" height="42" rx="8" fill="#339933"/><text x="120" y="189" text-anchor="middle" fill="#fff">Node.js</text><rect x="210" y="162" width="135" height="42" rx="8" fill="#252525"/><text x="277" y="189" text-anchor="middle" fill="#fff">JWT</text><rect x="360" y="162" width="145" height="42" rx="8" fill="#2D3748"/><text x="432" y="189" text-anchor="middle" fill="#fff">Prisma</text><rect x="520" y="162" width="135" height="42" rx="8" fill="#777BB4"/><text x="587" y="189" text-anchor="middle" fill="#fff">PHP · básico</text><rect x="670" y="162" width="120" height="42" rx="8" fill="#A8B9CC"/><text x="730" y="189" text-anchor="middle" fill="#17202A">C · básico</text></g>
+<text x="45" y="242" fill="#B9A9EA" font-size="20" font-weight="700">DATABASES &amp; DEVOPS</text>
+<g font-size="16" font-weight="600"><rect x="45" y="259" width="150" height="42" rx="8" fill="#4479A1"/><text x="120" y="286" text-anchor="middle" fill="#fff">MySQL</text><rect x="210" y="259" width="175" height="42" rx="8" fill="#316192"/><text x="297" y="286" text-anchor="middle" fill="#fff">PostgreSQL</text><rect x="400" y="259" width="150" height="42" rx="8" fill="#2496ED"/><text x="475" y="286" text-anchor="middle" fill="#fff">Docker</text></g>
+<text x="45" y="340" fill="#8B86A8" font-size="13">Tecnologias e conhecimentos em desenvolvimento contínuo</text>
+</g></svg>
