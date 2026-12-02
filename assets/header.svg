@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#160D35"/><stop offset=".55" stop-color="#2D1B69"/><stop offset="1" stop-color="#6474B9"/></linearGradient><radialGradient id="glow"><stop stop-color="#937CD5" stop-opacity=".65"/><stop offset="1" stop-color="#937CD5" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="230" rx="22" fill="url(#g)"/><circle cx="1020" cy="25" r="250" fill="url(#glow)"/><circle cx="180" cy="230" r="180" fill="url(#glow)" opacity=".45"/>
+<path d="M0 175 Q260 95 520 175 T1200 130 V230 H0Z" fill="#0D1117" opacity=".22"/>
+<text x="600" y="92" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="4">CARLOS JUSTINO</text>
+<text x="600" y="137" fill="#D9D2F4" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="2">BACKEND DEVELOPMENT  •  SOFTWARE DESIGN</text>
+<text x="600" y="177" fill="#B9A9EA" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14">DESIGN  ·  BUILD  ·  EVOLVE</text>
+</svg>
