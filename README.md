@@ -36,7 +36,7 @@ Backend Development · Databases · Aspiring Software Designer
 
 ##  About Me
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco actual em desenvolvimento backend e bases de dados.
+Sou estudante de **INFORMÁTICA**, com foco actual em desenvolvimento backend e bases de dados.
 
 O meu objectivo é tornar-me **Software Designer**, aprofundando conhecimentos em arquitectura de software, *System Design*, boas práticas e desenho de sistemas robustos e escaláveis.
 
