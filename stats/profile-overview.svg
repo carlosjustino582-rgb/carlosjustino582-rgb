@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210">
+<rect width="1100" height="210" rx="18" fill="#0D1117" stroke="#30245E"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="550" y="45" fill="#B9A9EA" font-size="20" font-weight="700">MY GITHUB JOURNEY</text>
+<g fill="#FFFFFF" font-size="17" font-weight="600"><text x="180" y="105">Backend</text><text x="440" y="105">Databases</text><text x="700" y="105">DevOps</text><text x="950" y="105">Software Design</text></g>
+<g fill="#937CD5"><rect x="80" y="123" width="200" height="7" rx="4"/><rect x="340" y="123" width="200" height="7" rx="4"/><rect x="600" y="123" width="200" height="7" rx="4"/><rect x="850" y="123" width="200" height="7" rx="4"/></g>
+<text x="550" y="173" fill="#9AA4B2" font-size="14">Learning by building, experimenting and improving every day</text>
+</g></svg>
