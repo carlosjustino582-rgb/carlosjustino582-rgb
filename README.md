@@ -6,7 +6,7 @@
 
 ### Olá, sou Carlos Justino 👋
 
-**Estudante de Análise e Desenvolvimento de Sistemas**  
+**Estudante**  
 Backend Development · Databases · Aspiring Software Designer
 
 <a href="https://github.com/carlosjustino582-rgb?tab=repositories">
