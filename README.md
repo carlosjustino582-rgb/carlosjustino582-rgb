@@ -1,117 +1,102 @@
-<!-- Perfil GitHub de Carlos Justino -->
+<a href="https://github.com/carlosjustino582-rgb">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2D1B69&height=200&section=header&text=DESIGN+BUILD+EVOLVE&fontSize=36&fontColor=6474B9&animation=twinkling&fontAlignY=38&desc=Carlos+Justino+%E2%80%A2+Aspiring+Software+Designer&descSize=16&descAlignY=58&descColor=937CD5"/>
+</a>
 
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0B1020,45:123B5D,100:0E7490&text=Carlos%20Justino&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=BACKEND%20DEVELOPMENT%20%7C%20SOFTWARE%20DESIGN&descAlignY=62&descSize=15"
-    width="100%"
-    alt="Carlos Justino — Backend Development e Software Design"
-  />
 
-  <p>
-    <b>Estudante de Análise e Desenvolvimento de Sistemas</b><br/>
-    A aprender, construir e evoluir através de projectos reais.
-  </p>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=6474B9&size=22&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+sou+Carlos+Justino+%F0%9F%91%8B;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Backend+Development+%7C+Software+Design;Node.js+%7C+Databases+%7C+Docker;A+aprender+a+desenhar+e+construir+bons+sistemas.)](https://github.com/carlosjustino582-rgb)
 
-  <a href="https://github.com/carlosjustino582-rgb?tab=repositories">
-    <img src="https://img.shields.io/badge/Explorar%20projectos-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Explorar projectos"/>
-  </a>
+<a href="https://github.com/carlosjustino582-rgb">
+  <img src="https://img.shields.io/badge/GitHub-Carlos%20Justino-2D1B69?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=carlosjustino582-rgb&color=6474B9&style=for-the-badge&label=Profile+Views&abbreviated=true"/>
+
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 📊 GitHub Stats
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas**, com interesse em desenvolvimento backend e na forma como aplicações e sistemas são concebidos, estruturados e construídos.
+<div align="center">
+  <img height="360px" src="https://github-readme-stats.vercel.app/api?username=carlosjustino582-rgb&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
+  &nbsp;
+  <img height="360px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosjustino582-rgb&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used languages"/>
+</div>
 
-O meu objectivo é evoluir para a área de **Software Design**, aprofundando conhecimentos em arquitectura de software, desenho de sistemas, boas práticas de desenvolvimento e criação de soluções escaláveis.
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=carlosjustino582-rgb&bg_color=0d1117&color=937cd5&line=6474b9&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity"/>
+</div>
 
-- 🔭 Actualmente, foco-me no desenvolvimento backend e na construção de APIs.
-- 🧠 Tenho interesse em arquitectura de software e *System Design*.
-- 🗄️ Gosto de trabalhar com bases de dados relacionais e modelação de dados.
-- 🌱 Aprendo continuamente através de estudo e projectos práticos.
+## 🛠️ Tech Stack
 
-## 🛠️ Tecnologias
+### Front-end
 
 <div align="center">
 
-  **Backend & ORM**
-
-  <img src="https://skillicons.dev/icons?i=nodejs,js,prisma,php" alt="Node.js, JavaScript, Prisma e PHP"/>
-
-  <br/><br/>
-
-  **Bases de dados**
-
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL e PostgreSQL"/>
-
-  <br/><br/>
-
-  **Frontend**
-
-  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML5 e CSS3"/>
-
-  <br/><br/>
-
-  **Ferramentas & ambiente**
-
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux" alt="Docker, Git, GitHub e Linux"/>
-
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/JWT-Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ES6"/>
-  <img src="https://img.shields.io/badge/C-Básico-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="Linguagem C básico"/>
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 </div>
 
-<details>
-  <summary><b>📚 Nível de contacto com as tecnologias</b></summary>
-  <br/>
-
-  | Tecnologia | Conhecimento |
-  |:--|:--|
-  | Node.js, JavaScript ES6 | Em desenvolvimento |
-  | MySQL, PostgreSQL | Em desenvolvimento |
-  | Prisma, JWT, Docker | Em aprendizagem prática |
-  | HTML5, CSS3 | Conhecimentos de desenvolvimento |
-  | PHP | Básico |
-  | Linguagem C | Básico |
-
-  <sub>Os níveis representam o meu percurso actual de aprendizagem, não certificações.</sub>
-</details>
-
-## 🚀 Projectos
+### Back-end
 
 <div align="center">
-  <a href="https://github.com/carlosjustino582-rgb/sena-executiva">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlosjustino582-rgb&repo=sena-executiva&theme=tokyonight&hide_border=true&bg_color=0B1020" alt="Projecto Sena Executiva"/>
-  </a>
-  <a href="https://github.com/carlosjustino582-rgb/game-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=carlosjustino582-rgb&repo=game-&theme=tokyonight&hide_border=true&bg_color=0B1020" alt="Projecto game-"/>
-  </a>
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP_Basics-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C_Basics-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
 </div>
 
-## 📈 GitHub em números
+### Databases
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=carlosjustino582-rgb&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="Estatísticas GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosjustino582-rgb&layout=compact&hide_border=true&bg_color=0B1020&title_color=38BDF8&text_color=CBD5E1" alt="Linguagens mais utilizadas"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=carlosjustino582-rgb&hide_border=true&background=0B1020&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="Sequência de contribuições"/>
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
 </div>
 
-## 🎯 O que quero aprofundar
+## ☁️ DevOps & Cloud
 
-- Software Design e arquitectura de software.
-- *System Design* e desenho de sistemas escaláveis.
-- Desenvolvimento de APIs robustas e seguras.
-- Modelação, optimização e gestão de bases de dados.
-- Boas práticas, código limpo e princípios de engenharia de software.
+### Containerização
+
+<div align="center">
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</div>
+
+### Ferramentas de desenvolvimento
+
+<div align="center">
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
 
 ---
 
+## 👨‍💻 About Me
+
 <div align="center">
-  <i>“Não quero apenas escrever código. Quero aprender a desenhar e construir bons sistemas.”</i>
-  <br/><br/>
-  <a href="https://github.com/carlosjustino582-rgb?tab=repositories">Ver todos os repositórios</a>
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco actual em desenvolvimento backend e bases de dados.
+
+O meu objectivo é tornar-me **Software Designer**, aprofundando conhecimentos em arquitectura de software, *System Design*, boas práticas e desenho de sistemas robustos e escaláveis.
+
+**Interesses:** Backend Engineering • Software Architecture • System Design • Database Design
+
 </div>
+
+---
+
+<a href="https://github.com/carlosjustino582-rgb">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2D1B69&height=160&section=footer&text=Design+with+purpose.+Build+with+quality.&fontSize=22&fontColor=6474B9&animation=twinkling&fontAlignY=55"/>
+</a>
