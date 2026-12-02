@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### Olá, sou Carlos Justino 👋
+### Carlos Quitumba
 
 **Estudante**  
 Backend Development · Databases · Aspiring Software Designer
@@ -34,7 +34,7 @@ Backend Development · Databases · Aspiring Software Designer
   <img width="100%" src="./assets/tech-stack.svg" alt="Tecnologias: JavaScript ES6, HTML5, CSS3, Node.js, JWT, Prisma, PHP, C, MySQL, PostgreSQL e Docker"/>
 </div>
 
-## 👨‍💻 About Me
+##  About Me
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, com foco actual em desenvolvimento backend e bases de dados.
 
@@ -44,7 +44,7 @@ O meu objectivo é tornar-me **Software Designer**, aprofundando conhecimentos e
 
 ---
 
-## 🚀 Projects
+##  Projects
 
 <div align="center">
 
